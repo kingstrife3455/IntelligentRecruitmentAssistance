@@ -1,0 +1,9 @@
+{
+    "dependencies": [
+        "."
+    ],
+    "graphs": {
+        "agent": "app.graph.builder:graph"
+    },
+    "env": ".env"
+}

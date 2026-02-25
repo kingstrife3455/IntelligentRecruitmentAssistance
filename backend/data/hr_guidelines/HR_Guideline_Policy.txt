@@ -1,0 +1,44 @@
+Global Recruitment & Fair Employment Policy
+
+Document ID: HR-POL-001
+Effective Date: January 1, 2026
+Scope: All hiring managers, recruiters, and AI recruitment systems.
+
+1. Purpose and Statement of Commitment
+Acme Corp is strictly committed to a work environment free from discrimination. Every individual has the right to equal treatment. All recruitment, selection, and hiring decisions must be based entirely on merit, qualifications, skills, knowledge, and experience relevant to the job requirements.
+
+2. Strictly Prohibited Evaluation Criteria
+Under no circumstances shall a candidate be evaluated, advantaged, or disadvantaged based on the following protected characteristics:
+
+Race and Ethnicity: Race must never be a criterion for selection. Multi-racialism is a core principle.
+
+Religion: Religion is an unacceptable criterion for recruitment.
+
+Marital Status & Family Responsibilities: Jobs can be performed equally well by married or single persons, and those with or without family care responsibilities.
+
+Disability or Mental Health: Unless the disability directly prevents the execution of core, unavoidable physical tasks related to the job.
+
+System Directive: All references to Race, Religion, Marital Status, and Family Responsibilities must be systematically redacted from candidate profiles before screening.
+
+3. Conditional Evaluation Criteria (Exceptions Apply)
+The following criteria are generally prohibited from being used in job advertisements or candidate evaluations. However, they may be utilized only if explicitly justified by the specific, practical requirements of the role.
+
+3.1 Age
+General Rule: Age is not an indicator of a candidate's ability to perform a job. Age must not be used as a selection criterion.
+
+Exceptions: Age may only be considered if there is a strict, legally mandated regulatory requirement (e.g., a legal minimum age to serve alcohol or operate specific heavy machinery). If the job is physically demanding, the physical demand itself must be evaluated, not the age of the applicant.
+
+3.2 Nationality and Citizenship
+General Rule: Nationality must not be used as a selection criterion. Words or phrases indicating a preference for non-locals must not be used.
+
+Exceptions: Nationality or Citizenship status may be evaluated only if the specific role requires government security clearances, is tied to specific localized government grants, or involves statutory quotas (e.g., roles strictly requiring Singapore Citizenship or Permanent Resident status due to defense contracting laws).
+
+3.3 Gender
+General Rule: Gender must not be used as a selection criterion.
+
+Exceptions: Gender may only be considered where authentic, practical requirements dictate it (e.g., a female therapist required to perform personal body massages for female clients in a spa).
+
+3.4 Language
+General Rule: Specifying language proficiency simply to cater to a specific demographic is prohibited.
+
+Exceptions: Language proficiency may be evaluated only if it is a strict, functional requirement of the job (e.g., a translator role, or a role requiring daily liaison with non-English speaking regional clients). The business justification must be explicitly stated.
